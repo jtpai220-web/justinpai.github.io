@@ -351,5 +351,8 @@ footer { padding: 4rem 0; text-align: center; background: #0f172a; color: #f8faf
 
 @media (max-width: 768px) {
   .showcase-grid, .dual-column { grid-template-columns: 1fr; }
-  .nav-links { gap: 1rem; }
+  nav { padding: 0.75rem 0; }
+  .nav-wrapper { flex-direction: column; gap: 0.5rem; }
+  .nav-links { flex-wrap: wrap; justify-content: center; gap: 0.35rem 0.9rem; padding: 0; }
+  .nav-links a { font-size: 0.75rem; letter-spacing: 0.01em; white-space: nowrap; }
 }
